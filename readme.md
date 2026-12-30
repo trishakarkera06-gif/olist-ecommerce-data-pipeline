@@ -56,7 +56,6 @@ The project involves:
 
 - `data/` – Raw and processed datasets.
 - `notebooks/` – Jupyter notebooks for exploration and preprocessing.
-- `src/` – Python source code.
 - `sql/` – SQL queries and database scripts.
 - `dashboards/` – Power BI dashboard files.
 - `docs/` – Project documentation.
